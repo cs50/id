@@ -33,7 +33,7 @@ def login(request):
 
 def callback(request):
     token = oauth.cs50.authorize_access_token(request)
-    request.session["userinfo"] = oauth.cs50.parse_id_token(request, token)
+    request.session["userinfo"] = token["userinfo"]
     return redirect(reverse("index"))
 
 

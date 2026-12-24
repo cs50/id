@@ -1,4 +1,5 @@
-Authlib==1.9.9
+Authlib==1.9.12; python_version < "3.11"
+Authlib==1.10.0; python_version >= "3.11"
 Flask==3.1.3
 Flask-Session==0.8.0
 requests==2.34.2
