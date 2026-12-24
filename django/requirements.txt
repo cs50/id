@@ -1,3 +1,4 @@
-Authlib==1.9.9
-Django==5.2.18
+Authlib==1.9.12; python_version < "3.11"
+Authlib==1.10.0; python_version >= "3.11"
+Django==5.2.20
 requests==2.34.2
